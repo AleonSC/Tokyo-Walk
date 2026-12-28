@@ -1,0 +1,19 @@
+{
+  "name": "tokyo-walk",
+  "version": "1.0.0",
+  "description": "A Tokyo district at night to stroll around in VR",
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "^6.0.0",
+    "@fontsource/dotgothic16": "^6.0.0",
+    "@fontsource/kaisei-decol": "^6.0.0",
+    "@fontsource/noto-sans-jp": "^6.0.0",
+    "@fontsource/reggae-one": "^6.0.0",
+    "@fontsource/rocknroll-one": "^6.0.0",
+    "@fontsource/yuji-syuku": "^6.0.0",
+    "@fontsource/zen-antique": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "iwer": "^2.10.0",
+    "three": "^0.188.0"
+  },
+  "private": true
+}
