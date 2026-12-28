@@ -1,0 +1,38 @@
+HOSHIMACHI NIGHT WALK - CREDITS
+
+VEHICLES (Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+All were changed for this place: simplified, recoloured, and the bus and lorry repainted.
+
+- Taxi: "Carbon Motors E7 taxi" by TSB3DMODELS, https://sketchfab.com/3d-models/210f95a0ea374c4fbdd27849f8c3c7a0
+- SUV: "Car" by Bryan, https://sketchfab.com/3d-models/e2a25f0ddf884e1e933d09eeaa16c8f9
+- Bus: "Isuzu Erga Mio bus" by own.guest, https://sketchfab.com/3d-models/050e8acd0bbc4da0902a8a874ef10fca
+- Mini truck: "Japanese mini truck" by chirag.swamy.1993, https://sketchfab.com/3d-models/d5d938791b30473498507ade5ad92066
+- Lorry: "Truck WIP" by Renafox, https://sketchfab.com/3d-models/33e925207e134652bd8c2465e5c16957
+- Small car: "Smart by material" by Beztao centro de diseño, https://sketchfab.com/3d-models/27a7f393d3134e90b30d03bc6805cfb1
+- Saloon: "Gourami luxury saloon" by Fishboe, https://sketchfab.com/3d-models/bf29aca039c447ab913608e3f6818875
+- Bicycles: "Bicycle" by pot4tochip, https://sketchfab.com/3d-models/467c6873188044ee85066fa3cea957f5
+
+SURFACES
+Poly Haven photo scans (CC0), https://polyhaven.com, and CC0 panoramas for the rooms behind windows.
+
+PEOPLE AND THEIR MOVEMENTS
+Microsoft Rocketbox avatar library, https://github.com/microsoft/Microsoft-Rocketbox (changed: simplified and repacked), under the MIT License:
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+THREE.JS
+https://threejs.org, under the MIT License:
+
+Copyright (c) 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
